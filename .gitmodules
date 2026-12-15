@@ -6,3 +6,7 @@
 	path = apps/study-frontend
 	url = https://github.com/JesseRafaelDasNeves/study-frontend.git
 	branch = main
+[submodule "apps/study-api-files"]
+	path = apps/study-api-files
+	url = https://github.com/JesseRafaelDasNeves/study-api-files.git
+	branch = main
